@@ -124,6 +124,8 @@
 - [daily_stock_analysis（中国語／英語）](https://github.com/ZhuLinsen/daily_stock_analysis) ![](https://shvyac.github.io/b/ZhuLinsen/daily_stock_analysis.svg) - LLM 駆動のマルチマーケット株式分析システム（中国 A 株中心）。複数ソースの相場・リアルタイムニュース・意思決定ダッシュボード・自動通知、無料の定期実行に対応。
 - [TradeMaster（英語）](https://github.com/TradeMaster-NTU/TradeMaster) ![](https://shvyac.github.io/b/TradeMaster-NTU/TradeMaster.svg) - 強化学習志向の定量取引プラットフォーム（NTU）。
 - [QuantDinger](https://github.com/OpenByteInc/QuantDinger) ![](https://shvyac.github.io/b/OpenByteInc/QuantDinger.svg) - AI を活用した市場調査、Python 戦略のバックテスト、ペーパートレードに対応するセルフホスト型のプラットフォーム。([GitHub](https://github.com/OpenByteInc/QuantDinger))
+- [ArcticDB（英語）](https://github.com/man-group/ArcticDB) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/man-group/ArcticDB.svg) - Man Group 製のサーバーレス DataFrame データベース。時系列データを S3 や LMDB にバージョン付きで保存できる。ソース公開（BSL 1.1）で、本番・業務利用には有償ライセンスが必要。
+- [csp（英語）](https://github.com/Point72/csp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Point72/csp.svg) - Point72 製のリアクティブなストリーム処理ライブラリ（C++ エンジン、Python API）。同じイベント駆動コードをシミュレーションとリアルタイムの両方で動かせる。
 
 ---
 
@@ -161,6 +163,7 @@
 
 - [Machine Learning for Trading（英語）](https://github.com/stefan-jansen/machine-learning-for-trading) ![](https://shvyac.github.io/b/stefan-jansen/machine-learning-for-trading.svg) - Jansen 著 ML for Trading のコード／ノートブック（第3版：データ取得から実運用まで）。（[ml4trading.io](https://ml4trading.io)）
 - [Quantopian Lectures（アーカイブ）（英語）](https://github.com/quantopian/research_public) ![](https://shvyac.github.io/b/quantopian/research_public.svg) - ファクターやパイプラインの古典的な講義ノート。
+- [J.P. Morgan Python Training（英語）](https://github.com/jpmorganchase/python-training) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/jpmorganchase/python-training.svg) - J.P. Morgan のビジネスアナリスト・トレーダー向けに作られた、Python による数値計算とデータ可視化の入門ノートブック。
 - [Awesome LLM Quantitative Trading Papers（英語）](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) ![](https://shvyac.github.io/b/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers.svg) - LLM ベース定量取引の論文集。
 - [SSRN（英語）](https://papers.ssrn.com/) - ファイナンス・経済学のワーキングペーパー。
 

@@ -126,6 +126,8 @@ Research stacks for factor models, ML workflows, and portfolio analytics.
 - [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ![](https://shvyac.github.io/b/ZhuLinsen/daily_stock_analysis.svg) - LLM-powered multi-market stock analysis system (strong China A-share focus): multi-source quotes, real-time news, decision dashboard, and automated notifications with free scheduled runs.
 - [TradeMaster](https://github.com/TradeMaster-NTU/TradeMaster) ![](https://shvyac.github.io/b/TradeMaster-NTU/TradeMaster.svg) - RL-oriented quantitative trading platform (NTU).
 - [QuantDinger](https://github.com/OpenByteInc/QuantDinger) ![](https://shvyac.github.io/b/OpenByteInc/QuantDinger.svg) - Self-hosted workspace for AI-assisted research, Python strategy backtesting and paper trading. ([GitHub](https://github.com/OpenByteInc/QuantDinger))
+- [ArcticDB](https://github.com/man-group/ArcticDB) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/man-group/ArcticDB.svg) - Serverless DataFrame database from Man Group for versioned time-series data on S3 or LMDB. Source-available (BSL 1.1): production / business use needs a paid license.
+- [csp](https://github.com/Point72/csp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Point72/csp.svg) - Reactive stream-processing library from Point72 (C++ engine, Python API): the same event-driven code runs in simulation and in real time.
 
 ---
 
@@ -163,6 +165,7 @@ Learning material and paper collections (still not advice).
 
 - [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading) ![](https://shvyac.github.io/b/stefan-jansen/machine-learning-for-trading.svg) - Code / notebooks companion to Jansen’s ML-for-trading book (3rd edition: from data sourcing to live execution). ([ml4trading.io](https://ml4trading.io))
 - [Quantopian Lectures (archived)](https://github.com/quantopian/research_public) ![](https://shvyac.github.io/b/quantopian/research_public.svg) - Classic lecture notebooks on factors and pipelines.
+- [J.P. Morgan Python Training](https://github.com/jpmorganchase/python-training) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/jpmorganchase/python-training.svg) - Introductory notebooks on numerical computing and data visualization in Python, written for J.P. Morgan business analysts and traders.
 - [Awesome LLM Quantitative Trading Papers](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) ![](https://shvyac.github.io/b/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers.svg) - Papers on LLM-based quantitative trading.
 - [SSRN](https://papers.ssrn.com/) - Working papers across finance and economics.
 
